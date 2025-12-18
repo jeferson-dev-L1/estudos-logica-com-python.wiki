@@ -174,3 +174,43 @@ organização de projetos
 
 uso prático do Git e GitHub
 
+# Introdução 2
+
+🧠 Desafios de Lógica com Python — Listas e Strings
+
+Esta seção apresenta desafios introdutórios e intermediários para o estudo da lógica de programação em Python, com foco no uso de variáveis, listas e estruturas de controle.
+
+📌 Desafio 1 — Variável e Lista de Strings
+
+Utilização de uma variável do tipo string e de uma lista contendo múltiplas strings, com exibição dos dados por meio de um laço de repetição.
+
+Conceitos abordados:
+
+Variáveis
+
+Strings
+
+Listas
+
+Laço for
+
+📌 Desafio 2 — Gerenciador de Frutas
+
+Sistema simples com menu interativo que permite adicionar, listar, buscar e remover frutas, utilizando listas e estruturas de controle.
+
+Conceitos abordados:
+
+Listas
+
+Condicionais (if / elif / else)
+
+Laço while
+
+Entrada e saída de dados
+
+Validação básica
+
+🎯 Objetivo
+
+Consolidar os fundamentos da lógica de programação em Python por meio de desafios práticos e progressivos, incentivando a evolução e a criação de novos exercícios.
+
